@@ -1,0 +1,585 @@
+{
+  "report_version": 1,
+  "archive_csv_count": 12,
+  "expected_csv_count": 12,
+  "total_input_rows": 2481,
+  "schema_columns": [
+    "TXN_NO",
+    "TXN_DATE",
+    "TYPE",
+    "PARTY_CODE",
+    "PARTY_NAME",
+    "MOBILE",
+    "VILLAGE",
+    "VARIETY",
+    "GRADE",
+    "QTY",
+    "UNIT",
+    "RATE",
+    "AMOUNT",
+    "MARKET",
+    "PAY_DATE",
+    "REMARKS",
+    "CHAMBER",
+    "BAGS"
+  ],
+  "checks": {
+    "all_columns_present_in_order": true,
+    "nonblank_required_fields": "checked per row",
+    "dates_parseable": "checked per nonblank date",
+    "numeric_fields_parseable_and_in_range": "checked per nonblank numeric field",
+    "type_and_unit_categories": "checked against source-supported categories",
+    "payment_not_before_transaction": "checked where both dates parse",
+    "exact_duplicate_rows": 49,
+    "test_marker_rows": 11
+  },
+  "monthly": [
+    {
+      "file": "YCS_ledger_2025_12.csv",
+      "input_rows": 196,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 1,
+        "PAY_DATE:invalid_date": 10
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "input_rows": 260,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 2,
+        "PAY_DATE:invalid_date": 15
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_02.csv",
+      "input_rows": 253,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 2,
+        "PAY_DATE:invalid_date": 9
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_03.csv",
+      "input_rows": 261,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:invalid_date": 9
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_04.csv",
+      "input_rows": 262,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 3,
+        "PAY_DATE:invalid_date": 12
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_05.csv",
+      "input_rows": 224,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 1,
+        "PAY_DATE:invalid_date": 12
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_06.csv",
+      "input_rows": 204,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 1,
+        "PAY_DATE:invalid_date": 7
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "input_rows": 189,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 2,
+        "PAY_DATE:invalid_date": 3
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_08.csv",
+      "input_rows": 144,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 1,
+        "PAY_DATE:invalid_date": 4
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_09.csv",
+      "input_rows": 136,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 2,
+        "PAY_DATE:invalid_date": 7
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "input_rows": 161,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:before_transaction": 1,
+        "PAY_DATE:invalid_date": 8
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_11.csv",
+      "input_rows": 191,
+      "header_matches": true,
+      "issue_counts": {
+        "PAY_DATE:invalid_date": 10
+      }
+    }
+  ],
+  "duplicate_rows": [
+    {
+      "file": "YCS_ledger_2025_12.csv",
+      "row": 59,
+      "duplicate_of": {
+        "file": "YCS_ledger_2025_12.csv",
+        "row": 44
+      }
+    },
+    {
+      "file": "YCS_ledger_2025_12.csv",
+      "row": 74,
+      "duplicate_of": {
+        "file": "YCS_ledger_2025_12.csv",
+        "row": 6
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 60,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_01.csv",
+        "row": 30
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 65,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_01.csv",
+        "row": 49
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 87,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_01.csv",
+        "row": 25
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 119,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_01.csv",
+        "row": 36
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 180,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_01.csv",
+        "row": 20
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 184,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_01.csv",
+        "row": 49
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_02.csv",
+      "row": 50,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_02.csv",
+        "row": 47
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_02.csv",
+      "row": 183,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_02.csv",
+        "row": 143
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_02.csv",
+      "row": 250,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_02.csv",
+        "row": 228
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_03.csv",
+      "row": 98,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_03.csv",
+        "row": 54
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_03.csv",
+      "row": 165,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_03.csv",
+        "row": 49
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_03.csv",
+      "row": 248,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_03.csv",
+        "row": 131
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_04.csv",
+      "row": 95,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_04.csv",
+        "row": 52
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_04.csv",
+      "row": 116,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_04.csv",
+        "row": 63
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_04.csv",
+      "row": 146,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_04.csv",
+        "row": 138
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_04.csv",
+      "row": 232,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_04.csv",
+        "row": 174
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_04.csv",
+      "row": 238,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_04.csv",
+        "row": 4
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_04.csv",
+      "row": 242,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_04.csv",
+        "row": 121
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_05.csv",
+      "row": 133,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_05.csv",
+        "row": 17
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_05.csv",
+      "row": 180,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_05.csv",
+        "row": 136
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_05.csv",
+      "row": 194,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_05.csv",
+        "row": 68
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_06.csv",
+      "row": 34,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_06.csv",
+        "row": 11
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_06.csv",
+      "row": 117,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_06.csv",
+        "row": 116
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_06.csv",
+      "row": 134,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_06.csv",
+        "row": 51
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_06.csv",
+      "row": 194,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_06.csv",
+        "row": 87
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_06.csv",
+      "row": 204,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_06.csv",
+        "row": 84
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 141,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_07.csv",
+        "row": 127
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 150,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_07.csv",
+        "row": 24
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 167,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_07.csv",
+        "row": 25
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 175,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_07.csv",
+        "row": 90
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 179,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_07.csv",
+        "row": 118
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 189,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_07.csv",
+        "row": 75
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_08.csv",
+      "row": 48,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_08.csv",
+        "row": 19
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_08.csv",
+      "row": 110,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_08.csv",
+        "row": 89
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_08.csv",
+      "row": 121,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_08.csv",
+        "row": 29
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_09.csv",
+      "row": 40,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_09.csv",
+        "row": 4
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_09.csv",
+      "row": 41,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_09.csv",
+        "row": 3
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_09.csv",
+      "row": 108,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_09.csv",
+        "row": 35
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_09.csv",
+      "row": 112,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_09.csv",
+        "row": 104
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "row": 11,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_10.csv",
+        "row": 10
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "row": 99,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_10.csv",
+        "row": 40
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "row": 147,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_10.csv",
+        "row": 103
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "row": 157,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_10.csv",
+        "row": 119
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_11.csv",
+      "row": 111,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_11.csv",
+        "row": 93
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_11.csv",
+      "row": 143,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_11.csv",
+        "row": 9
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_11.csv",
+      "row": 155,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_11.csv",
+        "row": 57
+      }
+    },
+    {
+      "file": "YCS_ledger_2026_11.csv",
+      "row": 182,
+      "duplicate_of": {
+        "file": "YCS_ledger_2026_11.csv",
+        "row": 166
+      }
+    }
+  ],
+  "test_rows": [
+    {
+      "file": "YCS_ledger_2025_12.csv",
+      "row": 193
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 35
+    },
+    {
+      "file": "YCS_ledger_2026_01.csv",
+      "row": 164
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 54
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 55
+    },
+    {
+      "file": "YCS_ledger_2026_07.csv",
+      "row": 176
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "row": 55
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "row": 103
+    },
+    {
+      "file": "YCS_ledger_2026_10.csv",
+      "row": 147
+    },
+    {
+      "file": "YCS_ledger_2026_11.csv",
+      "row": 116
+    },
+    {
+      "file": "YCS_ledger_2026_11.csv",
+      "row": 165
+    }
+  ],
+  "privacy": "No source cell values are included."
+}

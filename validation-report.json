@@ -38,6 +38,98 @@
       "file": "YCS_ledger_2025_12.csv",
       "input_rows": 196,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 11
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 1,
         "PAY_DATE:invalid_date": 10
@@ -47,6 +139,98 @@
       "file": "YCS_ledger_2026_01.csv",
       "input_rows": 260,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 17
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 2,
         "PAY_DATE:invalid_date": 15
@@ -56,6 +240,98 @@
       "file": "YCS_ledger_2026_02.csv",
       "input_rows": 253,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 11
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 2,
         "PAY_DATE:invalid_date": 9
@@ -65,6 +341,98 @@
       "file": "YCS_ledger_2026_03.csv",
       "input_rows": 261,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 9
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:invalid_date": 9
       }
@@ -73,6 +441,98 @@
       "file": "YCS_ledger_2026_04.csv",
       "input_rows": 262,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 15
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 3,
         "PAY_DATE:invalid_date": 12
@@ -82,6 +542,98 @@
       "file": "YCS_ledger_2026_05.csv",
       "input_rows": 224,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 13
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 1,
         "PAY_DATE:invalid_date": 12
@@ -91,6 +643,98 @@
       "file": "YCS_ledger_2026_06.csv",
       "input_rows": 204,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 8
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 1,
         "PAY_DATE:invalid_date": 7
@@ -100,6 +744,98 @@
       "file": "YCS_ledger_2026_07.csv",
       "input_rows": 189,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 5
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 2,
         "PAY_DATE:invalid_date": 3
@@ -109,6 +845,98 @@
       "file": "YCS_ledger_2026_08.csv",
       "input_rows": 144,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 5
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 1,
         "PAY_DATE:invalid_date": 4
@@ -118,6 +946,98 @@
       "file": "YCS_ledger_2026_09.csv",
       "input_rows": 136,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 9
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 2,
         "PAY_DATE:invalid_date": 7
@@ -127,6 +1047,98 @@
       "file": "YCS_ledger_2026_10.csv",
       "input_rows": 161,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 9
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:before_transaction": 1,
         "PAY_DATE:invalid_date": 8
@@ -136,6 +1148,98 @@
       "file": "YCS_ledger_2026_11.csv",
       "input_rows": 191,
       "header_matches": true,
+      "column_checks": {
+        "TXN_NO": {
+          "rule": "required nonblank identifier",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TXN_DATE": {
+          "rule": "required parseable date",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "TYPE": {
+          "rule": "required supported transaction category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_CODE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PARTY_NAME": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MOBILE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VILLAGE": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "VARIETY": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "GRADE": {
+          "rule": "required nonblank category",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "QTY": {
+          "rule": "required positive numeric quantity",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "UNIT": {
+          "rule": "required supported unit",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "RATE": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "AMOUNT": {
+          "rule": "required nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "MARKET": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "PAY_DATE": {
+          "rule": "optional parseable date; not before transaction date",
+          "result": "review",
+          "issue_count": 10
+        },
+        "REMARKS": {
+          "rule": "optional field; blank counted, value suppressed",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "CHAMBER": {
+          "rule": "optional field; blank counted",
+          "result": "pass",
+          "issue_count": 0
+        },
+        "BAGS": {
+          "rule": "optional nonnegative numeric value",
+          "result": "pass",
+          "issue_count": 0
+        }
+      },
       "issue_counts": {
         "PAY_DATE:invalid_date": 10
       }
@@ -145,6 +1249,7 @@
     {
       "file": "YCS_ledger_2025_12.csv",
       "row": 59,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2025_12.csv",
         "row": 44
@@ -153,6 +1258,7 @@
     {
       "file": "YCS_ledger_2025_12.csv",
       "row": 74,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2025_12.csv",
         "row": 6
@@ -161,6 +1267,7 @@
     {
       "file": "YCS_ledger_2026_01.csv",
       "row": 60,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_01.csv",
         "row": 30
@@ -169,6 +1276,7 @@
     {
       "file": "YCS_ledger_2026_01.csv",
       "row": 65,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_01.csv",
         "row": 49
@@ -177,6 +1285,7 @@
     {
       "file": "YCS_ledger_2026_01.csv",
       "row": 87,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_01.csv",
         "row": 25
@@ -185,6 +1294,7 @@
     {
       "file": "YCS_ledger_2026_01.csv",
       "row": 119,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_01.csv",
         "row": 36
@@ -193,6 +1303,7 @@
     {
       "file": "YCS_ledger_2026_01.csv",
       "row": 180,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_01.csv",
         "row": 20
@@ -201,6 +1312,7 @@
     {
       "file": "YCS_ledger_2026_01.csv",
       "row": 184,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_01.csv",
         "row": 49
@@ -209,6 +1321,7 @@
     {
       "file": "YCS_ledger_2026_02.csv",
       "row": 50,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_02.csv",
         "row": 47
@@ -217,6 +1330,7 @@
     {
       "file": "YCS_ledger_2026_02.csv",
       "row": 183,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_02.csv",
         "row": 143
@@ -225,6 +1339,7 @@
     {
       "file": "YCS_ledger_2026_02.csv",
       "row": 250,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_02.csv",
         "row": 228
@@ -233,6 +1348,7 @@
     {
       "file": "YCS_ledger_2026_03.csv",
       "row": 98,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_03.csv",
         "row": 54
@@ -241,6 +1357,7 @@
     {
       "file": "YCS_ledger_2026_03.csv",
       "row": 165,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_03.csv",
         "row": 49
@@ -249,6 +1366,7 @@
     {
       "file": "YCS_ledger_2026_03.csv",
       "row": 248,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_03.csv",
         "row": 131
@@ -257,6 +1375,7 @@
     {
       "file": "YCS_ledger_2026_04.csv",
       "row": 95,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_04.csv",
         "row": 52
@@ -265,6 +1384,7 @@
     {
       "file": "YCS_ledger_2026_04.csv",
       "row": 116,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_04.csv",
         "row": 63
@@ -273,6 +1393,7 @@
     {
       "file": "YCS_ledger_2026_04.csv",
       "row": 146,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_04.csv",
         "row": 138
@@ -281,6 +1402,7 @@
     {
       "file": "YCS_ledger_2026_04.csv",
       "row": 232,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_04.csv",
         "row": 174
@@ -289,6 +1411,7 @@
     {
       "file": "YCS_ledger_2026_04.csv",
       "row": 238,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_04.csv",
         "row": 4
@@ -297,6 +1420,7 @@
     {
       "file": "YCS_ledger_2026_04.csv",
       "row": 242,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_04.csv",
         "row": 121
@@ -305,6 +1429,7 @@
     {
       "file": "YCS_ledger_2026_05.csv",
       "row": 133,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_05.csv",
         "row": 17
@@ -313,6 +1438,7 @@
     {
       "file": "YCS_ledger_2026_05.csv",
       "row": 180,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_05.csv",
         "row": 136
@@ -321,6 +1447,7 @@
     {
       "file": "YCS_ledger_2026_05.csv",
       "row": 194,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_05.csv",
         "row": 68
@@ -329,6 +1456,7 @@
     {
       "file": "YCS_ledger_2026_06.csv",
       "row": 34,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_06.csv",
         "row": 11
@@ -337,6 +1465,7 @@
     {
       "file": "YCS_ledger_2026_06.csv",
       "row": 117,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_06.csv",
         "row": 116
@@ -345,6 +1474,7 @@
     {
       "file": "YCS_ledger_2026_06.csv",
       "row": 134,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_06.csv",
         "row": 51
@@ -353,6 +1483,7 @@
     {
       "file": "YCS_ledger_2026_06.csv",
       "row": 194,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_06.csv",
         "row": 87
@@ -361,6 +1492,7 @@
     {
       "file": "YCS_ledger_2026_06.csv",
       "row": 204,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_06.csv",
         "row": 84
@@ -369,6 +1501,7 @@
     {
       "file": "YCS_ledger_2026_07.csv",
       "row": 141,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_07.csv",
         "row": 127
@@ -377,6 +1510,7 @@
     {
       "file": "YCS_ledger_2026_07.csv",
       "row": 150,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_07.csv",
         "row": 24
@@ -385,6 +1519,7 @@
     {
       "file": "YCS_ledger_2026_07.csv",
       "row": 167,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_07.csv",
         "row": 25
@@ -393,6 +1528,7 @@
     {
       "file": "YCS_ledger_2026_07.csv",
       "row": 175,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_07.csv",
         "row": 90
@@ -401,6 +1537,7 @@
     {
       "file": "YCS_ledger_2026_07.csv",
       "row": 179,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_07.csv",
         "row": 118
@@ -409,6 +1546,7 @@
     {
       "file": "YCS_ledger_2026_07.csv",
       "row": 189,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_07.csv",
         "row": 75
@@ -417,6 +1555,7 @@
     {
       "file": "YCS_ledger_2026_08.csv",
       "row": 48,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_08.csv",
         "row": 19
@@ -425,6 +1564,7 @@
     {
       "file": "YCS_ledger_2026_08.csv",
       "row": 110,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_08.csv",
         "row": 89
@@ -433,6 +1573,7 @@
     {
       "file": "YCS_ledger_2026_08.csv",
       "row": 121,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_08.csv",
         "row": 29
@@ -441,6 +1582,7 @@
     {
       "file": "YCS_ledger_2026_09.csv",
       "row": 40,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_09.csv",
         "row": 4
@@ -449,6 +1591,7 @@
     {
       "file": "YCS_ledger_2026_09.csv",
       "row": 41,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_09.csv",
         "row": 3
@@ -457,6 +1600,7 @@
     {
       "file": "YCS_ledger_2026_09.csv",
       "row": 108,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_09.csv",
         "row": 35
@@ -465,6 +1609,7 @@
     {
       "file": "YCS_ledger_2026_09.csv",
       "row": 112,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_09.csv",
         "row": 104
@@ -473,6 +1618,7 @@
     {
       "file": "YCS_ledger_2026_10.csv",
       "row": 11,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_10.csv",
         "row": 10
@@ -481,6 +1627,7 @@
     {
       "file": "YCS_ledger_2026_10.csv",
       "row": 99,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_10.csv",
         "row": 40
@@ -489,6 +1636,7 @@
     {
       "file": "YCS_ledger_2026_10.csv",
       "row": 147,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_10.csv",
         "row": 103
@@ -497,6 +1645,7 @@
     {
       "file": "YCS_ledger_2026_10.csv",
       "row": 157,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_10.csv",
         "row": 119
@@ -505,6 +1654,7 @@
     {
       "file": "YCS_ledger_2026_11.csv",
       "row": 111,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_11.csv",
         "row": 93
@@ -513,6 +1663,7 @@
     {
       "file": "YCS_ledger_2026_11.csv",
       "row": 143,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_11.csv",
         "row": 9
@@ -521,6 +1672,7 @@
     {
       "file": "YCS_ledger_2026_11.csv",
       "row": 155,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_11.csv",
         "row": 57
@@ -529,6 +1681,7 @@
     {
       "file": "YCS_ledger_2026_11.csv",
       "row": 182,
+      "reason": "exact full-row copy",
       "duplicate_of": {
         "file": "YCS_ledger_2026_11.csv",
         "row": 166
@@ -538,47 +1691,58 @@
   "test_rows": [
     {
       "file": "YCS_ledger_2025_12.csv",
-      "row": 193
+      "row": 193,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_01.csv",
-      "row": 35
+      "row": 35,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_01.csv",
-      "row": 164
+      "row": 164,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_07.csv",
-      "row": 54
+      "row": 54,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_07.csv",
-      "row": 55
+      "row": 55,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_07.csv",
-      "row": 176
+      "row": 176,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_10.csv",
-      "row": 55
+      "row": 55,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_10.csv",
-      "row": 103
+      "row": 103,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_10.csv",
-      "row": 147
+      "row": 147,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_11.csv",
-      "row": 116
+      "row": 116,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     },
     {
       "file": "YCS_ledger_2026_11.csv",
-      "row": 165
+      "row": 165,
+      "reason": "explicit test/testing marker found; confirm before excluding"
     }
   ],
   "privacy": "No source cell values are included."

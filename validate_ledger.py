@@ -35,6 +35,26 @@ DATE_FORMATS = (
     "%d/%m/%y", "%d-%b-%y", "%d-%B-%y",
 )
 TEST_PATTERN = re.compile(r"\btest(?:ing)?\b", re.IGNORECASE)
+COLUMN_RULES = {
+    "TXN_NO": "required nonblank identifier",
+    "TXN_DATE": "required parseable date",
+    "TYPE": "required supported transaction category",
+    "PARTY_CODE": "optional field; blank counted, value suppressed",
+    "PARTY_NAME": "optional field; blank counted, value suppressed",
+    "MOBILE": "optional field; blank counted, value suppressed",
+    "VILLAGE": "optional field; blank counted, value suppressed",
+    "VARIETY": "required nonblank category",
+    "GRADE": "required nonblank category",
+    "QTY": "required positive numeric quantity",
+    "UNIT": "required supported unit",
+    "RATE": "required nonnegative numeric value",
+    "AMOUNT": "required nonnegative numeric value",
+    "MARKET": "optional field; blank counted",
+    "PAY_DATE": "optional parseable date; not before transaction date",
+    "REMARKS": "optional field; blank counted, value suppressed",
+    "CHAMBER": "optional field; blank counted",
+    "BAGS": "optional nonnegative numeric value",
+}
 
 
 def parse_date(value: str) -> dt.date | None:
@@ -122,12 +142,16 @@ def validate_archive(path: str) -> dict:
                     counts.update(row_issues)
                     digest = row_digest(normalized)
                     if digest in seen:
-                        duplicate_rows.append({"file": source, "row": row_no, "duplicate_of": {"file": seen[digest][0], "row": seen[digest][1]}})
+                        duplicate_rows.append({"file": source, "row": row_no, "reason": "exact full-row copy", "duplicate_of": {"file": seen[digest][0], "row": seen[digest][1]}})
                     else:
                         seen[digest] = (source, row_no)
                     if any(TEST_PATTERN.search(v or "") for v in normalized.values()):
-                        test_rows.append({"file": source, "row": row_no})
-                monthly.append({"file": source, "input_rows": file_rows, "header_matches": header_ok, "issue_counts": dict(sorted(counts.items()))})
+                        test_rows.append({"file": source, "row": row_no, "reason": "explicit test/testing marker found; confirm before excluding"})
+                column_checks = {}
+                for col, rule in COLUMN_RULES.items():
+                    issue_count = sum(n for issue, n in counts.items() if issue.startswith(f"{col}:"))
+                    column_checks[col] = {"rule": rule, "result": "review" if issue_count else "pass", "issue_count": issue_count}
+                monthly.append({"file": source, "input_rows": file_rows, "header_matches": header_ok, "column_checks": column_checks, "issue_counts": dict(sorted(counts.items()))})
 
     expected_months = 12
     return {

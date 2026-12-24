@@ -186,6 +186,13 @@ def main() -> None:
     with open(args.output, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(report, handle, indent=2, ensure_ascii=False)
         handle.write("\n")
+    for month in report["monthly"]:
+        for column, result in month["column_checks"].items():
+            print(f'{month["file"]}: {column}={result["result"]} issues={result["issue_count"]}')
+    for item in report["duplicate_rows"]:
+        print(f'{item["file"]}:{item["row"]}: duplicate ({item["reason"]})')
+    for item in report["test_rows"]:
+        print(f'{item["file"]}:{item["row"]}: test row ({item["reason"]})')
     print(json.dumps({"csv_files": report["archive_csv_count"], "rows": report["total_input_rows"], "duplicate_copies": report["checks"]["exact_duplicate_rows"], "test_rows": report["checks"]["test_marker_rows"], "report": args.output}, ensure_ascii=False))
 
 
